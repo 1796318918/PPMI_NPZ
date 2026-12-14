@@ -1,0 +1,15 @@
+确保脚本运行的时候当前目录都是 work2-dti/
+# RUN EXPERIMENT
+1_*.sh 加载不同的模态格式,验证基准模型在不同模态的效果,数据集可选 PPMI和ADNI
+2_*.sh 做对比实验的Dataset和Trainier,主要区别在于数据shape是(b,2,91,109,91)
+4_new_contrastive.sh 实验模型
+
+# VISUALIZATION
+visual.sh
+
+#ANALYSIS
+python result.py main()中更改 task 和 log_name
+
+#PLOT
+plot.sh
+# python ./results/plot.py --model NewContrastive --task ProdromalvsPD
